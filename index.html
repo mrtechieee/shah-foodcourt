@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shah Food Court | Luxury Vegetarian Restaurant</title>
+    <meta name="description" content="Experience the Rich Taste of Pure Vegetarian Cuisine at Shah Food Court.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Shah Food Court</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#reservation" class="btn-primary">Book Table</a>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <span class="close-menu"><i class="fas fa-times"></i></span>
+        <ul class="mobile-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#reservation" class="btn-primary" style="margin-top:2rem">Book Table</a>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-up">Shah Food Court</h1>
+            <p class="fade-up delay-1">"Experience the Rich Taste of Pure Vegetarian Cuisine."</p>
+            <div class="hero-btns fade-up delay-2">
+                <a href="#menu" class="btn-outline">View Menu</a>
+                <a href="#reservation" class="btn-primary">Reserve Table</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-content reveal fade-up">
+                <h2 class="section-title" style="text-align: left;">Our Story</h2>
+                <p>Shah Food Court is a modern vegetarian restaurant dedicated to serving fresh, authentic, and
+                    delicious Indian cuisine. Our chefs carefully prepare each dish using high-quality ingredients to
+                    create unforgettable flavors and a memorable dining experience.</p>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-leaf"></i>
+                        <span>100% Pure Veg</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-utensils"></i>
+                        <span>Premium Quality</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-seedling"></i>
+                        <span>Fresh Ingredients</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-images reveal fade-up delay-1">
+                <img src="assets/images/restaurant_interior.png" alt="Restaurant Interior" class="img-large">
+                <img src="assets/images/chef_cooking.png" alt="Chef Cooking" class="img-small">
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef Special Section -->
+    <section id="chef-special" class="chef-special bg-light">
+        <h2 class="section-title reveal fade-up">Chef Specials</h2>
+        <div class="container special-grid">
+            <div class="food-card reveal fade-up">
+                <div class="card-img">
+                    <img src="assets/images/paneer_butter_masala.png" alt="Paneer Butter Masala">
+                </div>
+                <div class="card-content">
+                    <h3>Paneer Butter Masala</h3>
+                    <p>Rich and creamy paneer curry cooked in a tomato gravy.</p>
+                    <span class="price">₹350</span>
+                </div>
+            </div>
+            <div class="food-card reveal fade-up delay-1">
+                <div class="card-img">
+                    <img src="assets/images/dal_makhani.png" alt="Dal Makhani">
+                </div>
+                <div class="card-content">
+                    <h3>Dal Makhani</h3>
+                    <p>Slow-cooked black lentils with butter and cream.</p>
+                    <span class="price">₹280</span>
+                </div>
+            </div>
+            <div class="food-card reveal fade-up">
+                <div class="card-img">
+                    <img src="assets/images/veg_biryani.png" alt="Veg Biryani">
+                </div>
+                <div class="card-content">
+                    <h3>Veg Biryani</h3>
+                    <p>Aromatic basmati rice cooked with fresh vegetables and spices.</p>
+                    <span class="price">₹320</span>
+                </div>
+            </div>
+            <div class="food-card reveal fade-up delay-1">
+                <div class="card-img">
+                    <img src="assets/images/veg_thali.png" alt="Special Veg Thali">
+                </div>
+                <div class="card-content">
+                    <h3>Special Veg Thali</h3>
+                    <p>A complete meal with multiple curries, breads, rice, and dessert.</p>
+                    <span class="price">₹450</span>
+                </div>
+            </div>
+            <div class="food-card reveal fade-up">
+                <div class="card-img">
+                    <img src="assets/images/chole_bhature.png" alt="Chole Bhature">
+                </div>
+                <div class="card-content">
+                    <h3>Chole Bhature</h3>
+                    <p>Spicy delicious chickpea curry with fluffy fried bread.</p>
+                    <span class="price">₹220</span>
+                </div>
+            </div>
+            <div class="food-card reveal fade-up delay-1">
+                <div class="card-img">
+                    <img src="assets/images/masala_dosa.png" alt="Masala Dosa">
+                </div>
+                <div class="card-content">
+                    <h3>Masala Dosa</h3>
+                    <p>Crispy south indian crepe filled with spiced potato mix.</p>
+                    <span class="price">₹180</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title reveal fade-up">Interactive Menu</h2>
+
+            <div class="menu-filters reveal fade-up delay-1">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="starter">Starters</button>
+                <button class="filter-btn" data-filter="main">Main Course</button>
+                <button class="filter-btn" data-filter="chinese">Chinese</button>
+                <button class="filter-btn" data-filter="bread">Breads</button>
+                <button class="filter-btn" data-filter="dessert">Desserts</button>
+            </div>
+
+            <div class="menu-grid reveal fade-up delay-2">
+                <!-- Starters -->
+                <div class="menu-item starter">
+                    <img src="assets/images/paneer_tikka.png" alt="Paneer Tikka">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Paneer Tikka</h4>
+                            <span class="price">₹250</span>
+                        </div>
+                        <p>Marinated paneer grilled to perfection in tandoor.</p>
+                    </div>
+                </div>
+                <div class="menu-item starter">
+                    <img src="assets/images/veg_manchurian.png" alt="Veg Manchurian">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Veg Manchurian</h4>
+                            <span class="price">₹220</span>
+                        </div>
+                        <p>Crispy vegetable balls in a spicy soy-based sauce.</p>
+                    </div>
+                </div>
+
+                <!-- Main Course -->
+                <div class="menu-item main">
+                    <img src="assets/images/paneer_butter_masala.png" alt="Paneer Butter Masala">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Paneer Butter Masala</h4>
+                            <span class="price">₹350</span>
+                        </div>
+                        <p>Rich and creamy paneer curry in tomato gravy.</p>
+                    </div>
+                </div>
+                <div class="menu-item main">
+                    <img src="assets/images/dal_makhani.png" alt="Dal Makhani">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Dal Makhani</h4>
+                            <span class="price">₹280</span>
+                        </div>
+                        <p>Slow-cooked black lentils with butter and cream.</p>
+                    </div>
+                </div>
+                <div class="menu-item main">
+                    <img src="assets/images/mix_veg.png" alt="Mix Veg">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Mix Veg</h4>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p>Assorted fresh vegetables tossed with Indian spices.</p>
+                    </div>
+                </div>
+                <div class="menu-item main">
+                    <img src="assets/images/masala_dosa.png" alt="Masala Dosa">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Masala Dosa</h4>
+                            <span class="price">₹180</span>
+                        </div>
+                        <p>Crispy south indian crepe filled with spiced potato mix.</p>
+                    </div>
+                </div>
+
+                <!-- Chinese -->
+                <div class="menu-item chinese">
+                    <img src="assets/images/hakka_noodles.png" alt="Hakka Noodles">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Veg Hakka Noodles</h4>
+                            <span class="price">₹200</span>
+                        </div>
+                        <p>Wok tossed noodles with fresh crunch vegetables.</p>
+                    </div>
+                </div>
+                <div class="menu-item chinese">
+                    <img src="assets/images/chilli_paneer.png" alt="Chilli Paneer">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Chilli Paneer</h4>
+                            <span class="price">₹260</span>
+                        </div>
+                        <p>Battered paneer cubes tossed in rich spicy soy sauce.</p>
+                    </div>
+                </div>
+                <div class="menu-item chinese">
+                    <img src="assets/images/spring_rolls.png" alt="Spring Rolls">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Veg Spring Rolls</h4>
+                            <span class="price">₹180</span>
+                        </div>
+                        <p>Golden crispy rolls stuffed with savory vegetables.</p>
+                    </div>
+                </div>
+
+                <!-- Breads -->
+                <div class="menu-item bread">
+                    <img src="assets/images/garlic_naan.png" alt="Garlic Naan">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Garlic Naan</h4>
+                            <span class="price">₹80</span>
+                        </div>
+                        <p>Fresh flatbread topped with garlic and butter.</p>
+                    </div>
+                </div>
+                <div class="menu-item bread">
+                    <img src="assets/images/garlic_naan.png" alt="Butter Naan">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Butter Naan</h4>
+                            <span class="price">₹60</span>
+                        </div>
+                        <p>Soft and fluffy flatbread brushed with butter.</p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item dessert">
+                    <img src="assets/images/gulab_jamun.png" alt="Gulab Jamun">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Gulab Jamun</h4>
+                            <span class="price">₹100</span>
+                        </div>
+                        <p>Soft milk-solid dumplings soaked in rose syrup.</p>
+                    </div>
+                </div>
+                <div class="menu-item dessert">
+                    <img src="assets/images/rasmalai.png" alt="Rasmalai">
+                    <div class="item-info">
+                        <div class="item-header">
+                            <h4>Rasmalai</h4>
+                            <span class="price">₹120</span>
+                        </div>
+                        <p>Spongy paneer discs in sweetened clotted cream.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery bg-light">
+        <h2 class="section-title reveal fade-up">Our Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item reveal fade-up">
+                <img src="assets/images/restaurant_interior.png" alt="Interior">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item reveal fade-up delay-1">
+                <img src="assets/images/veg_thali.png" alt="Food">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item reveal fade-up">
+                <img src="assets/images/chef_cooking.png" alt="Chef">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item reveal fade-up delay-1">
+                <img src="assets/images/paneer_butter_masala.png" alt="Food">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item reveal fade-up">
+                <img src="assets/images/shahi_paneer.png" alt="Food">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+            <div class="gallery-item reveal fade-up delay-1">
+                <img src="assets/images/hero_bg.png" alt="Ambiance">
+                <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shah Full Menu Section -->
+    <section id="full-menu" class="full-menu">
+        <h2 class="section-title reveal fade-up">Shah Menu</h2>
+        <div class="container full-menu-container reveal fade-up delay-1">
+            <div class="menu-category">
+                <h3>Starters</h3>
+                <ul class="price-list">
+                    <li><span class="dish-name">Paneer Tikka</span><span class="dots"></span><span
+                            class="dish-price">₹250</span></li>
+                    <li><span class="dish-name">Veg Manchurian</span><span class="dots"></span><span
+                            class="dish-price">₹220</span></li>
+                    <li><span class="dish-name">Crispy Corn</span><span class="dots"></span><span
+                            class="dish-price">₹190</span></li>
+                    <li><span class="dish-name">Spring Rolls</span><span class="dots"></span><span
+                            class="dish-price">₹180</span></li>
+                </ul>
+            </div>
+            <div class="menu-category">
+                <h3>Chinese</h3>
+                <ul class="price-list">
+                    <li><span class="dish-name">Veg Hakka Noodles</span><span class="dots"></span><span
+                            class="dish-price">₹200</span></li>
+                    <li><span class="dish-name">Chilli Paneer (Dry/Gravy)</span><span class="dots"></span><span
+                            class="dish-price">₹260</span></li>
+                    <li><span class="dish-name">Veg Fried Rice</span><span class="dots"></span><span
+                            class="dish-price">₹190</span></li>
+                    <li><span class="dish-name">Veg Sweet Corn Moup</span><span class="dots"></span><span
+                            class="dish-price">₹120</span></li>
+                </ul>
+            </div>
+            <div class="menu-category">
+                <h3>Main Course</h3>
+                <ul class="price-list">
+                    <li><span class="dish-name">Paneer Butter Masala</span><span class="dots"></span><span
+                            class="dish-price">₹350</span></li>
+                    <li><span class="dish-name">Dal Makhani</span><span class="dots"></span><span
+                            class="dish-price">₹280</span></li>
+                    <li><span class="dish-name">Shahi Paneer</span><span class="dots"></span><span
+                            class="dish-price">₹330</span></li>
+                    <li><span class="dish-name">Mix Veg</span><span class="dots"></span><span
+                            class="dish-price">₹260</span></li>
+                    <li><span class="dish-name">Chole Bhature</span><span class="dots"></span><span
+                            class="dish-price">₹220</span></li>
+                </ul>
+            </div>
+            <div class="menu-category">
+                <h3>South Indian</h3>
+                <ul class="price-list">
+                    <li><span class="dish-name">Plain Dosa</span><span class="dots"></span><span
+                            class="dish-price">₹120</span></li>
+                    <li><span class="dish-name">Masala Dosa</span><span class="dots"></span><span
+                            class="dish-price">₹180</span></li>
+                    <li><span class="dish-name">Onion Rava Dosa</span><span class="dots"></span><span
+                            class="dish-price">₹200</span></li>
+                    <li><span class="dish-name">Idli Sambar (2 pcs)</span><span class="dots"></span><span
+                            class="dish-price">₹100</span></li>
+                </ul>
+            </div>
+            <div class="menu-category">
+                <h3>Breads</h3>
+                <ul class="price-list">
+                    <li><span class="dish-name">Tandoori Roti</span><span class="dots"></span><span
+                            class="dish-price">₹30</span></li>
+                    <li><span class="dish-name">Butter Naan</span><span class="dots"></span><span
+                            class="dish-price">₹60</span></li>
+                    <li><span class="dish-name">Garlic Naan</span><span class="dots"></span><span
+                            class="dish-price">₹80</span></li>
+                    <li><span class="dish-name">Lachha Paratha</span><span class="dots"></span><span
+                            class="dish-price">₹50</span></li>
+                </ul>
+            </div>
+            <div class="menu-category">
+                <h3>Desserts</h3>
+                <ul class="price-list">
+                    <li><span class="dish-name">Gulab Jamun (2 pcs)</span><span class="dots"></span><span
+                            class="dish-price">₹100</span></li>
+                    <li><span class="dish-name">Rasmalai (2 pcs)</span><span class="dots"></span><span
+                            class="dish-price">₹120</span></li>
+                    <li><span class="dish-name">Kaju Katli (250g)</span><span class="dots"></span><span
+                            class="dish-price">₹250</span></li>
+                    <li><span class="dish-name">Vanilla Ice Cream</span><span class="dots"></span><span
+                            class="dish-price">₹80</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial">
+        <div class="container">
+            <h2 class="section-title reveal fade-up">What Our Guests Say</h2>
+            <div class="testimonial-slider reveal fade-up delay-1">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"Best vegetarian food and great ambience. The Paneer Butter Masala was absolutely exquisite. We
+                        loved the luxury feel of the place."</p>
+                    <div class="customer-info">
+                        <img src="assets/images/customer_portrait.png" alt="Customer">
+                        <div>
+                            <h4>Rahul Sharma</h4>
+                            <span>Food Critic</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Additional static cards -->
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"A wonderful fine-dining experience. The staff was incredibly courteous, and the Royal Veg Thali
+                        is a must-try for everyone."</p>
+                    <div class="customer-info">
+                        <div class="avatar-placeholder">P</div>
+                        <div>
+                            <h4>Priya Patel</h4>
+                            <span>Local Guide</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                            class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>"The presentation of the food is top-notch, matching the beautiful modern interior. Will
+                        definitely come back with family."</p>
+                    <div class="customer-info">
+                        <div class="avatar-placeholder">A</div>
+                        <div>
+                            <h4>Arjun Singh</h4>
+                            <span>Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="reservation">
+        <div class="container reservation-container">
+            <div class="reservation-content reveal fade-up">
+                <h2 class="section-title" style="text-align: left;">Book a Table</h2>
+                <p>Reserve your spot to enjoy an unforgettable dining experience. We recommend booking in advance for
+                    weekends.</p>
+                <form class="reservation-form">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <input type="text" id="name" required>
+                            <label for="name">Your Name</label>
+                            <div class="line"></div>
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" id="phone" required>
+                            <label for="phone">Phone Number</label>
+                            <div class="line"></div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email Address</label>
+                            <div class="line"></div>
+                        </div>
+                        <div class="input-group">
+                            <input type="number" id="guests" min="1" max="20" required>
+                            <label for="guests">No. of Guests</label>
+                            <div class="line"></div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <input type="date" id="date" required>
+                            <label for="date" class="active-label">Date</label>
+                            <div class="line"></div>
+                        </div>
+                        <div class="input-group">
+                            <input type="time" id="time" required>
+                            <label for="time" class="active-label">Time</label>
+                            <div class="line"></div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">Reserve
+                        Table</button>
+                    <p class="form-message"></p>
+                </form>
+            </div>
+            <div class="reservation-image reveal fade-up delay-1">
+                <img src="assets/images/garlic_naan.png" alt="Reservation Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact bg-light">
+        <div class="container">
+            <h2 class="section-title reveal fade-up">Contact Us</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info reveal fade-up">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Shah Food Court<br>Food Street<br>City, India</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 XXXXX XXXXX</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@shahfoodcourt.com</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container reveal fade-up delay-1">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.822830232464!2d77.2273!3d28.6139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM2JzUwLjAiTiA3N8KwMTMnMzguMyJF!5e0!3m2!1sen!2sin!4v1619623838424!5m2!1sen!2sin"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3 class="logo" style="margin-bottom: 1rem;">Shah Food Court</h3>
+                <p>Experience the rich taste of pure vegetarian cuisine in a luxurious fine-dining environment.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Opening Hours</h4>
+                <ul>
+                    <li>Monday - Sunday</li>
+                    <li>10:00 AM - 11:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Shah Food Court. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
